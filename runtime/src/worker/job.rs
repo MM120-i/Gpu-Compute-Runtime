@@ -1,0 +1,1 @@
+// job struct, status flow, retry decision
